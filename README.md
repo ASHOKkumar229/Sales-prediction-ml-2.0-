@@ -1,6 +1,7 @@
 # Sales-prediction-ml-2.0-
 # Sales Prediction Using Machine Learning
 
+
 ## Project Overview
 This project builds a simple machine learning model to predict product sales based on advertising budgets for TV, Radio, and Newspaper. It is designed as a beginner-level data science project.
 
